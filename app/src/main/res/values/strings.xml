@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="logo">Logo Android</string>
+    <string name="Nom_complet">TOURE KIKOUN IDRIS</string>
+    <string name="Titre">Développeur Android</string>
+    <string name="numero">+225 01 01 360 533</string>
+    <string name="t_l_phone">Téléphone</string>
+    <string name="mail">\@idristoure</string>
+    <string name="r_seau_social">Réseau social</string>
+    <string name="email">idristoure90@gmail.com</string>
+    <string name="email1">Email</string>
+</resources>
